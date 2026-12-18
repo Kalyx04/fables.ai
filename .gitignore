@@ -1,0 +1,52 @@
+﻿# Dependencies and package manager lockfiles
+**/node_modules/
+package-lock.json
+npm-shrinkwrap.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+bun.lock
+
+# Build output and coverage
+**/dist/
+**/build/
+coverage/
+.nyc_output/
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+
+# Logs and runtime files
+*.log
+logs/
+pids/
+*.pid
+*.seed
+
+# Caches and temporary files
+.cache/
+.vite/
+.turbo/
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local database files
+*.sqlite
+*.sqlite3
+*.db
